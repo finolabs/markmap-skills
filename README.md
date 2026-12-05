@@ -19,6 +19,8 @@ Turn notes and documents into editable Markdown and interactive Markmap mindmaps
   <a href="#google-antigravity"><img src="https://img.shields.io/badge/Antigravity-plugin-7FE2CE" alt="Antigravity plugin"></a>
 </p>
 
+<p align="center">Markmap Skills by FINOLABS is an AI mindmap generator: it turns notes and documents into Markmap mindmaps.</p>
+
 <p align="center"><strong><a href="https://finolabs.io/finolabs/markmap-skills/">Markmap Skills on finolabs.io</a></strong> · more from <a href="https://finolabs.io/">FINOLABS</a></p>
 
 <p align="center">
