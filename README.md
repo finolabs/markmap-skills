@@ -29,7 +29,7 @@ Turn notes and documents into editable Markdown and interactive Markmap mindmaps
 
 ## What you get
 
-`markmap-skills` turns task-authorized notes and documents into editable Markdown and interactive Markmap HTML. Its instructions guide branch grouping, concise labels, folding, and decision tracking. Review generated content against your source before relying on it.
+`markmap-skills` turns task-authorized notes and documents into editable Markdown and interactive Markmap HTML. Its instructions guide branch grouping, concise labels, folding, and decision tracking. Review generated content against your source before relying on it. One skill: its description takes about 100 tokens at session start, and the full instructions load only when you ask for a mindmap.
 
 ### Outputs and requirements
 
